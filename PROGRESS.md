@@ -29,7 +29,8 @@ final output with ORT; the checks add what it can't see.
 ### Me
 
 - [ ] Decide:
-  - Include onnx2c + Emscripten as a baseline?
+  - Include 
+   + Emscripten as a baseline?
   - Which browsers to measure?
 - [ ] R1 notes:
   - What is inside an `.onnx` file (ModelProto, GraphProto, NodeProto, TensorProto, opset)?
@@ -74,6 +75,17 @@ If time:
 **Done when:** every op named in R3 compiles and all 200 random networks match ORT.
 
 ---
+
+### 23. 11
+- kontaktovat FEL
+- porozumění a popis ONNX souboru
+  - jak jsou nody pospojované, jak zapadají do sebe
+  - popis v lidckým jazyce
+  - popsat to jako graf
+  
+following task: 
+  - reprezentace do AST
+  
 
 ## Week 2 · 30 Nov – 6 Dec · Browser + first comparison
 
@@ -284,3 +296,9 @@ No new reading: check that every claim in the draft cites one of the sources abo
   - [ ] R4: Conv prototype and WebGPU experiment
   - [ ] R5: speed, size and load time vs ORT Web and ONNX-MLIR or onnx2c; WebLLM in context
 - [ ] **Submit, 17 Jan**
+
+
+
+
+
+
