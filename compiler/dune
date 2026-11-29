@@ -1,0 +1,11 @@
+; At build time, protoc + ocaml-protoc-plugin turn the ONNX schema into onnx.ml:
+; OCaml types and decoders for every message in onnx.proto.
+(rule
+ (targets onnx.ml)
+ (deps onnx.proto)
+ (action
+  (run protoc -I . --ocaml_out=. onnx.proto)))
+
+(executable
+ (name load)
+ (libraries ocaml-protoc-plugin))
