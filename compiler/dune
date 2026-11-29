@@ -6,6 +6,6 @@
  (action
   (run protoc -I . --ocaml_out=. onnx.proto)))
 
-(executable
- (name load)
+(executables
+ (names load ir_demo)
  (libraries ocaml-protoc-plugin))
