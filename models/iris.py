@@ -60,7 +60,7 @@ def main() -> None:
         external_data=False,
     )
     print(f"Wrote {OUTPUT_DIR / 'iris.onnx'}")
-
+    torch.save(model.state_dict(), OUTPUT_DIR / "iris.pt")
 
 if __name__ == "__main__":
     main()
