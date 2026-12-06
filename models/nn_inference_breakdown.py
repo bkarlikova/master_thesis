@@ -25,8 +25,7 @@ h1 = np.maximum(z1, 0)  # relu -> all negative numbers are 0, positive the same
 print("------------------------------------------------------")
 print("1st hidden layer:\n", h1.shape, h1)
 
-z2 = W2 @ h1 + b2
-h2 = np.maximum(z2, 0)
+h2 = W2 @ h1 + b2
 print("------------------------------------------------------")
 print("2nd hidden layer:\n", h2.shape, h2)
 
