@@ -1,7 +1,9 @@
 (* Demonstrates the IR: the Iris network built by hand, then printed and inspected.
-   Usage: dune exec ./ir_demo.exe *)
+   Usage: dune exec ./ir_demo.exe 
+   *)
 
-open Ir
+open Ir_types
+open Ir_impl
 
 (* --- Operator definitions ------------------------------------------------------ *)
 
