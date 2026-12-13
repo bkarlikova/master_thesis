@@ -1,2 +1,9 @@
-(executable
- (name to_python))
+(rule
+ (targets onnx.ml)
+ (deps onnx.proto)
+ (action
+  (run protoc -I . --ocaml_out=. onnx.proto)))
+
+(executables
+ (names to_python)
+ (libraries ocaml-protoc-plugin))

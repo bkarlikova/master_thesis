@@ -5,8 +5,7 @@ type operator =
 
 type kind =
   | Input                     
-  | Weight of float list 
-  | Computed 
+  | Weight of float list
 
 type tensor = {
   name: string;
@@ -32,19 +31,18 @@ let at t index =
   | Weight values ->
     if not (in_range t.dim index) then failwith ("at: index out of range in " ^ t.name);
     List.nth values (position t.dim index 0)
-  | Input | Computed -> failwith ("at: " ^ t.name ^ " has no values at compile time")
-
+  | Input -> failwith ("at: " ^ t.name ^ " has no values at compile time")
 
 type node = {
-  input: tensor list;
-  output: tensor;
+  input: string list;
+  output: string;
   operator: operator
 }
 
-
 type model = {
   x: tensor;
+  weights: tensor list;
   nodes: node list;
-  output: tensor;
+  output: string;
 }
 
