@@ -5,3 +5,4 @@ __pycache__/
 .venv/
 *.pt
 .claude
+progress_log.pdf
