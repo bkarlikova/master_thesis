@@ -52,4 +52,3 @@ model = helper.make_model(graph, opset_imports=[helper.make_opsetid("", 20)])
 onnx.checker.check_model(model)  # fun fact, that python onnx have such thing
 onnx.save(model, "tiny.onnx")
 print(onnx.printer.to_text(model))
-

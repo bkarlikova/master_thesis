@@ -1,6 +1,4 @@
-
 def multiply(A, B):
-
     if len(A[0]) != len(B):
         raise ValueError("inner dimentions does not match")
     C = [[0.0] * len(B[0]) for _ in range(len(A))]
