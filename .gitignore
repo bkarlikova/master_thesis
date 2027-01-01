@@ -6,3 +6,4 @@ __pycache__/
 *.pt
 .claude
 progress_log.pdf
+node_modules/
